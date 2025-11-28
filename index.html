@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Publicación en Threads</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra de navegación superior -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1>API de Threads</h1>
+        </div>
+        <div class="nav-right">
+            <div class="user-menu">
+                <div class="user-profile" id="userProfileBtn">
+                    <img src="https://via.placeholder.com/40x40/4a90e2/ffffff?text=U" alt="Perfil" class="profile-img">
+                </div>
+                <div class="user-dropdown" id="userDropdown">
+                    <div class="user-info">
+                        <img src="https://via.placeholder.com/60x60/4a90e2/ffffff?text=U" alt="Perfil" class="large-profile-img">
+                        <div class="user-details">
+                            <h3 id="userName">Usuario</h3>
+                            <p>Nivel: <span id="userLevel">Premium</span></p>
+                        </div>
+                    </div>
+                    <button class="logout-btn" id="logoutBtn">Cerrar sesión</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <div class="dashboard">
+            <div class="model-selector">
+                <button class="btn btn-primary" id="selectModelBtn">Seleccionar modelo</button>
+                <label class="model-label" id="modelLabel">Ningún modelo seleccionado</label>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn-text" id="publishTextBtn">Publicar Texto</button>
+                <button class="btn btn-photo" id="publishPhotoBtn">Publicar Foto</button>
+                <button class="btn btn-pin" id="pinPostBtn">Fijar Publicación</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
